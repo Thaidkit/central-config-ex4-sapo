@@ -1,0 +1,3 @@
+message: "Production Environment"
+init:
+  amount: 1000000000
